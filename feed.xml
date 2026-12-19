@@ -6,7 +6,21 @@
     <atom:link href="https://tucanarat.github.io/youtube-haber-takip/feed.xml" rel="self" type="application/rss+xml" />
     <description>Takip edilen YouTube haber kanallarındaki yeni videolar</description>
     <language>tr</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:09:47 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:07:34 +0000</lastBuildDate>
+    <item>
+      <title>ANKA Haber Ajansı: Tüm Emeklilerin Sendikası, "Yoksulluğu Paylaşmak İstemiyoruz" başlığıyla açıklama yapıyor #Canlı</title>
+      <link>https://www.youtube.com/watch?v=hz5WALZMeeE</link>
+      <guid isPermaLink="false">hz5WALZMeeE</guid>
+      <pubDate>Sat, 19 Dec 2026 00:46:32 +0000</pubDate>
+      <description>ANKA Haber Ajansı kanalından yeni video: Tüm Emeklilerin Sendikası, "Yoksulluğu Paylaşmak İstemiyoruz" başlığıyla açıklama yapıyor #Canlı</description>
+    </item>
+    <item>
+      <title>ANKA Haber Ajansı: TBMM Genel Kurulu 2027 Yılı Bütçe Kanunu Teklifi görüşmeleri #Canlı</title>
+      <link>https://www.youtube.com/watch?v=lPsq7hL0Qxs</link>
+      <guid isPermaLink="false">lPsq7hL0Qxs</guid>
+      <pubDate>Sat, 19 Dec 2026 00:35:35 +0000</pubDate>
+      <description>ANKA Haber Ajansı kanalından yeni video: TBMM Genel Kurulu 2027 Yılı Bütçe Kanunu Teklifi görüşmeleri #Canlı</description>
+    </item>
     <item>
       <title>SÖZCÜ TV: Pınar Erbaş ile Haber Bülteni  | 18 Aralık</title>
       <link>https://www.youtube.com/watch?v=Use82xPBhqc</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="false">sZxmQv7nAOs</guid>
       <pubDate>Fri, 18 Dec 2026 13:13:10 +0000</pubDate>
       <description>Cumhuriyet kanalından yeni video: Yıldızoğlu'ndan G20 değerlendirmesi: 'AB, Amerika'ya karşı blok oluşturuyor, ABD ciddiye alınmadı'</description>
-    </item>
-    <item>
-      <title>ANKA Haber Ajansı: TİP Milletvekili Ahmet Şık, TBMM’de basın toplantısı düzenliyor #Canlı</title>
-      <link>https://www.youtube.com/watch?v=ttqC6WmQEoc</link>
-      <guid isPermaLink="false">ttqC6WmQEoc</guid>
-      <pubDate>Fri, 18 Dec 2026 13:09:12 +0000</pubDate>
-      <description>ANKA Haber Ajansı kanalından yeni video: TİP Milletvekili Ahmet Şık, TBMM’de basın toplantısı düzenliyor #Canlı</description>
-    </item>
-    <item>
-      <title>Cumhuriyet: #CANLI | TBMM'de 12.gün! Bütçe görüşmeleri devam ediyor</title>
-      <link>https://www.youtube.com/watch?v=IcBTvR_FYTg</link>
-      <guid isPermaLink="false">IcBTvR_FYTg</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:22 +0000</pubDate>
-      <description>Cumhuriyet kanalından yeni video: #CANLI | TBMM'de 12.gün! Bütçe görüşmeleri devam ediyor</description>
     </item>
   </channel>
 </rss>
