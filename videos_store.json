@@ -127265,7 +127265,7 @@
   },
   "9a0QQ7VciwA": {
     "id": "9a0QQ7VciwA",
-    "title": "Nedim Bayhan ile Haber Bülteni",
+    "title": "#CANLI Nedim Bayhan ile Haber Bülteni",
     "link": "https://www.youtube.com/watch?v=9a0QQ7VciwA",
     "published": "2026-12-19T19:45:46+00:00",
     "published_ts": 1797709546,
@@ -127273,10 +127273,10 @@
   },
   "h1zFRg8us9M": {
     "id": "h1zFRg8us9M",
-    "title": "#CANLI Nagihan Turhan ile Haber Bülteni",
+    "title": "Nagihan Turhan ile Haber Bülteni",
     "link": "https://www.youtube.com/watch?v=h1zFRg8us9M",
-    "published": "2026-12-19T19:43:51+00:00",
-    "published_ts": 1797709431,
+    "published": "2026-12-20T17:07:56+00:00",
+    "published_ts": 1797786476,
     "channel_name": "SÖZCÜ TV"
   },
   "n4IHM_hrd_o": {
@@ -127854,5 +127854,29 @@
     "published": "2026-12-20T09:25:03+00:00",
     "published_ts": 1797758703,
     "channel_name": "Tele2 Haber"
+  },
+  "bk72yOxknFY": {
+    "id": "bk72yOxknFY",
+    "title": "CHP Genel Başkanı Kemal Kılıçdaroğlu, ⁠Ahmed Arif Anması'nda / Diyarbakır #Canlı",
+    "link": "https://www.youtube.com/watch?v=bk72yOxknFY",
+    "published": "2026-12-20T16:01:17+00:00",
+    "published_ts": 1797782477,
+    "channel_name": "ANKA Haber Ajansı"
+  },
+  "hM3TjEKuRe8": {
+    "id": "hM3TjEKuRe8",
+    "title": "Özlem Zengin: Ben samimiyetle dedim ki, bu listeler açıklansın",
+    "link": "https://www.youtube.com/shorts/hM3TjEKuRe8",
+    "published": "2026-12-20T15:00:26+00:00",
+    "published_ts": 1797778826,
+    "channel_name": "ANKA Haber Ajansı"
+  },
+  "9IuTrkYv1G0": {
+    "id": "9IuTrkYv1G0",
+    "title": "Muhammet Emin Akbaşoğlu: Kişi başına düşen milli gelir 20 bin doları aşıyor",
+    "link": "https://www.youtube.com/shorts/9IuTrkYv1G0",
+    "published": "2026-12-20T14:45:02+00:00",
+    "published_ts": 1797777902,
+    "channel_name": "ANKA Haber Ajansı"
   }
 }
