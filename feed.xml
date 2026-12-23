@@ -6,7 +6,21 @@
     <atom:link href="https://tucanarat.github.io/youtube-haber-takip/feed.xml" rel="self" type="application/rss+xml" />
     <description>Takip edilen YouTube haber kanallarındaki yeni videolar</description>
     <language>tr</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:00:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:14:44 +0000</lastBuildDate>
+    <item>
+      <title>ANKA Haber Ajansı: CHP Grup Toplantısı / TBMM #Canlı</title>
+      <link>https://www.youtube.com/watch?v=u6TRUItoGig</link>
+      <guid isPermaLink="false">u6TRUItoGig</guid>
+      <pubDate>Tue, 22 Dec 2026 23:38:33 +0000</pubDate>
+      <description>ANKA Haber Ajansı kanalından yeni video: CHP Grup Toplantısı / TBMM #Canlı</description>
+    </item>
+    <item>
+      <title>ANKA Haber Ajansı: Anahtar Parti Sözcüsü Ayhan Erel, partisinin genel merkezinde basın açıklaması yapıyor #Canlı</title>
+      <link>https://www.youtube.com/watch?v=jfhkAkflRBU</link>
+      <guid isPermaLink="false">jfhkAkflRBU</guid>
+      <pubDate>Tue, 22 Dec 2026 23:27:31 +0000</pubDate>
+      <description>ANKA Haber Ajansı kanalından yeni video: Anahtar Parti Sözcüsü Ayhan Erel, partisinin genel merkezinde basın açıklaması yapıyor #Canlı</description>
+    </item>
     <item>
       <title>SÖZCÜ TV: Pınar Erbaş ile Haber Bülteni  | 22 Aralık</title>
       <link>https://www.youtube.com/watch?v=5ciNpsDu124</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="false">V6Dsz5wxJoU</guid>
       <pubDate>Tue, 22 Dec 2026 13:00:20 +0000</pubDate>
       <description>Tele2 Haber kanalından yeni video: Erdoğan'dan yeni Anayasa mesajı! Özgür Özel'den flaş yanıt!</description>
-    </item>
-    <item>
-      <title>ANKA Haber Ajansı: Kemal Kılıçdaroğlu ‘fon vurgunu’na ilişkin konuştu: Bu atamaların altında bir tek kişinin imzası var</title>
-      <link>https://www.youtube.com/shorts/Ey1R9PIebaM</link>
-      <guid isPermaLink="false">Ey1R9PIebaM</guid>
-      <pubDate>Tue, 22 Dec 2026 12:59:49 +0000</pubDate>
-      <description>ANKA Haber Ajansı kanalından yeni video: Kemal Kılıçdaroğlu ‘fon vurgunu’na ilişkin konuştu: Bu atamaların altında bir tek kişinin imzası var</description>
-    </item>
-    <item>
-      <title>ANKA Haber Ajansı: Kemal Kılıçdaroğlu: “Selahattin Demirtaş niye içeride? Kaç yıldır içeride?"</title>
-      <link>https://www.youtube.com/shorts/fCofNV0W8Pw</link>
-      <guid isPermaLink="false">fCofNV0W8Pw</guid>
-      <pubDate>Tue, 22 Dec 2026 12:57:45 +0000</pubDate>
-      <description>ANKA Haber Ajansı kanalından yeni video: Kemal Kılıçdaroğlu: “Selahattin Demirtaş niye içeride? Kaç yıldır içeride?"</description>
     </item>
   </channel>
 </rss>
